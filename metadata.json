@@ -1,0 +1,6 @@
+{
+  "name": "မြေရာမြေပုံ · EstateMap",
+  "description": "အိမ်ခြံမြေလုပ်ငန်းသုံး မြေပုံကြည့်ရှုခြင်း၊ မြေဧရိယာတိုင်းတာခြင်းနှင့် အနီးအနားဝန်းကျင် စစ်ဆေးခြင်း Application",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
